@@ -66,6 +66,7 @@
     phpactor
   ] ++ lib.optionals (isLinux && desktop) [
     # -- desktop: move packages here --
+    appimage-run
     bitwarden-cli
     opencode
     tailscale
